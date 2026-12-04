@@ -1,12 +1,12 @@
 {
-  "version": "0.4.18",
-  "build": 4018,
+  "version": "0.4.19",
+  "build": 4024,
   "packages": [
     {
       "id": "core",
-      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.4.18/GKK2-Core-0.4.18-Windows.zip",
-      "bytes": 197401085,
-      "sha256": "465416f77a9faf6be51dc3272be4207ea4483e76935e7607ee83e558dbb7d040"
+      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.4.19/GKK2-Core-0.4.19-Windows.zip",
+      "bytes": 194734001,
+      "sha256": "d7e354e3e9bd0fefd412c8309f26c65e3ec33e9d4d92423f6b293c24afda1838"
     },
     {
       "id": "pack1",
@@ -32,11 +32,11 @@
     },
     {
       "id": "core",
-      "from_sha256": "247777ec98502541827fa8f070a9a92e2ae65b9d4560c177542f3ee338e1b765",
-      "to_sha256": "465416f77a9faf6be51dc3272be4207ea4483e76935e7607ee83e558dbb7d040",
-      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.4.18/GKK2-Patch-core-v0.4.17-to-v0.4.18.zip",
-      "bytes": 2212837,
-      "sha256": "3820c81b609fb8da8b979e8c2ea58e7ac6e7ae48e082d867755b042b783cd7f6"
+      "from_sha256": "465416f77a9faf6be51dc3272be4207ea4483e76935e7607ee83e558dbb7d040",
+      "to_sha256": "d7e354e3e9bd0fefd412c8309f26c65e3ec33e9d4d92423f6b293c24afda1838",
+      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.4.19/GKK2-Patch-core-v0.4.18-to-v0.4.19.zip",
+      "bytes": 36955257,
+      "sha256": "c67038f0bb742fbe034285a79d8f13bf2ab9d278586019b3beb7765d8c65796d"
     }
   ],
   "launcher": {
@@ -47,6 +47,10 @@
     "sha256": "9067c4f07a96300cc372eb000cd3874deba9b2641a2b6a9c4f8032015e08dbcf"
   },
   "announcements": [
+    {
+      "title": "0.4.19 更新",
+      "text": "- 避免短暫斷線時登出玩家，嘗試重新與伺服器同步。\n- 自動按螢幕更新率設定上限，最高 120 FPS。\n- 新增自動渲染比例及角色顯示距離。"
+    },
     {
       "title": "0.4.18 更新",
       "text": "修正任務交付條件與伺服器不同步的問題。"
@@ -15823,6 +15827,62 @@
       "to_sha256": "465416f77a9faf6be51dc3272be4207ea4483e76935e7607ee83e558dbb7d040",
       "bytes": 2212837,
       "sha256": "3820c81b609fb8da8b979e8c2ea58e7ac6e7ae48e082d867755b042b783cd7f6",
+      "kind": "patch"
+    },
+    {
+      "id": "core",
+      "bytes": 194734001,
+      "sha256": "d7e354e3e9bd0fefd412c8309f26c65e3ec33e9d4d92423f6b293c24afda1838",
+      "kind": "package",
+      "files": [
+        {
+          "path": "runtime/config/network_client.json",
+          "bytes": 227,
+          "sha256": "edc9fa719c9dfcca1be91f0b27a2a64be86506dacbb7be95c54817cb64a3fc12"
+        },
+        {
+          "path": "engine/GKK2.exe",
+          "bytes": 76607488,
+          "sha256": "d41f00a7962b6c106597d107229dcbaf755b874270723dd10dd431e0f23d6895"
+        },
+        {
+          "path": "engine/PlanarReflectorCPP.windows.template_release.x86_64.dll",
+          "bytes": 562176,
+          "sha256": "a37836be7268a625562b3a5030e04b0775be022007a8ea7b1d22496084e9286c"
+        },
+        {
+          "path": "runtime/config/client_runtime.json",
+          "bytes": 79,
+          "sha256": "bfea06a196fea3d052e4c3d747320cb6794ad7a51f4b85ef7786478755f4f6db"
+        },
+        {
+          "path": "runtime/config/release_packs.json",
+          "bytes": 268,
+          "sha256": "59b90c7fc0fb4de2688762f280cfc79831d07d8c83dab93ebe3eda71557cadc0"
+        },
+        {
+          "path": "使用方法.url",
+          "bytes": 68,
+          "sha256": "a7dffcd716daf30e7eb1d8cd7bcf88779082d8ef618ea70d06fa9ae48d39fbfb"
+        },
+        {
+          "path": "engine/GKK2.pck",
+          "bytes": 101143724,
+          "sha256": "d033ad3afb2c376b05fe61ce5865817de2b8f011462f7b138f84c1034561e188"
+        },
+        {
+          "path": "runtime/config/RELEASE_MANIFEST.json",
+          "bytes": 406,
+          "sha256": "ebb6494a06d6bc0ec0d8d6e30b78d10324da4d69bfa79237b742b302022bc566"
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "from_sha256": "465416f77a9faf6be51dc3272be4207ea4483e76935e7607ee83e558dbb7d040",
+      "to_sha256": "d7e354e3e9bd0fefd412c8309f26c65e3ec33e9d4d92423f6b293c24afda1838",
+      "bytes": 36955257,
+      "sha256": "c67038f0bb742fbe034285a79d8f13bf2ab9d278586019b3beb7765d8c65796d",
       "kind": "patch"
     }
   ]
