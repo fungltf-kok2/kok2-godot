@@ -15758,5 +15758,61 @@
     "bytes": 36955257,
     "sha256": "c67038f0bb742fbe034285a79d8f13bf2ab9d278586019b3beb7765d8c65796d",
     "kind": "patch"
+  },
+  {
+    "id": "core",
+    "bytes": 194731685,
+    "sha256": "70e668dc6dd6c8915b4b63f0e48b1be14881d4157231810ec7e8562ef1b5b863",
+    "kind": "package",
+    "files": [
+      {
+        "path": "runtime/config/network_client.json",
+        "bytes": 227,
+        "sha256": "edc9fa719c9dfcca1be91f0b27a2a64be86506dacbb7be95c54817cb64a3fc12"
+      },
+      {
+        "path": "engine/GKK2.exe",
+        "bytes": 76607488,
+        "sha256": "d41f00a7962b6c106597d107229dcbaf755b874270723dd10dd431e0f23d6895"
+      },
+      {
+        "path": "engine/PlanarReflectorCPP.windows.template_release.x86_64.dll",
+        "bytes": 562176,
+        "sha256": "a37836be7268a625562b3a5030e04b0775be022007a8ea7b1d22496084e9286c"
+      },
+      {
+        "path": "runtime/config/client_runtime.json",
+        "bytes": 79,
+        "sha256": "bfea06a196fea3d052e4c3d747320cb6794ad7a51f4b85ef7786478755f4f6db"
+      },
+      {
+        "path": "runtime/config/release_packs.json",
+        "bytes": 268,
+        "sha256": "59b90c7fc0fb4de2688762f280cfc79831d07d8c83dab93ebe3eda71557cadc0"
+      },
+      {
+        "path": "使用方法.url",
+        "bytes": 68,
+        "sha256": "a7dffcd716daf30e7eb1d8cd7bcf88779082d8ef618ea70d06fa9ae48d39fbfb"
+      },
+      {
+        "path": "engine/GKK2.pck",
+        "bytes": 101141388,
+        "sha256": "128b9472663504d1f999054da8a61c0b7f0a5482bded6f89b81f6a4db81735fc"
+      },
+      {
+        "path": "runtime/config/RELEASE_MANIFEST.json",
+        "bytes": 406,
+        "sha256": "bdc5dc35e25073d326d9742f8d98be1d66ae23ce8794160f9dbfe1feb495e875"
+      }
+    ]
+  },
+  {
+    "id": "core",
+    "from_sha256": "d7e354e3e9bd0fefd412c8309f26c65e3ec33e9d4d92423f6b293c24afda1838",
+    "to_sha256": "70e668dc6dd6c8915b4b63f0e48b1be14881d4157231810ec7e8562ef1b5b863",
+    "bytes": 825160,
+    "sha256": "00374a5b6ee12fa090c916afd7177df64e2418ecd852e1270e20c0c589083fff",
+    "kind": "patch"
   }
 ]
