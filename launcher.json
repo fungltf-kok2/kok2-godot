@@ -1,12 +1,12 @@
 {
-  "version": "0.5.3",
-  "build": 5003,
+  "version": "0.5.4",
+  "build": 5004,
   "packages": [
     {
       "id": "core",
-      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.5.3/GKK2-Core-0.5.3-Windows.zip",
-      "bytes": 194889028,
-      "sha256": "bb0acef87ef709a66aa9613cb9401b2f8c074cbc47768e9ea7d1d827527a1267"
+      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.5.4/GKK2-Core-0.5.4-Windows.zip",
+      "bytes": 194895938,
+      "sha256": "59df396c660ce74bfe2bf7012337bcbfe87cece74a9a4d58f506a05f019d81e3"
     },
     {
       "id": "pack1",
@@ -32,11 +32,11 @@
     },
     {
       "id": "core",
-      "from_sha256": "875842e23f6bc7b6895b415a0b8e7567d2fcd057aaa98258769b4f327b68d0d1",
-      "to_sha256": "bb0acef87ef709a66aa9613cb9401b2f8c074cbc47768e9ea7d1d827527a1267",
-      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.5.3/GKK2-Patch-core-v0.5.2-to-v0.5.3.zip",
-      "bytes": 863599,
-      "sha256": "b680e43ae7d50518682110a2c47a082766527f4d9caf39cd9bb4d5d752a663a1"
+      "from_sha256": "bb0acef87ef709a66aa9613cb9401b2f8c074cbc47768e9ea7d1d827527a1267",
+      "to_sha256": "59df396c660ce74bfe2bf7012337bcbfe87cece74a9a4d58f506a05f019d81e3",
+      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.5.4/GKK2-Patch-core-v0.5.3-to-v0.5.4.zip",
+      "bytes": 828995,
+      "sha256": "ae8c5f4ed9ffbc2b12568e82b9ac2e9e3ea6586c422c946b2f9cbbac6aa03f03"
     }
   ],
   "launcher": {
@@ -47,6 +47,10 @@
     "sha256": "9067c4f07a96300cc372eb000cd3874deba9b2641a2b6a9c4f8032015e08dbcf"
   },
   "announcements": [
+    {
+      "title": "0.5.4 更新",
+      "text": "修正部分技能施放閃退問題"
+    },
     {
       "title": "0.5.3 更新",
       "text": "修正技能渲染"
@@ -16235,6 +16239,62 @@
       "to_sha256": "bb0acef87ef709a66aa9613cb9401b2f8c074cbc47768e9ea7d1d827527a1267",
       "bytes": 863599,
       "sha256": "b680e43ae7d50518682110a2c47a082766527f4d9caf39cd9bb4d5d752a663a1",
+      "kind": "patch"
+    },
+    {
+      "id": "core",
+      "bytes": 194895938,
+      "sha256": "59df396c660ce74bfe2bf7012337bcbfe87cece74a9a4d58f506a05f019d81e3",
+      "kind": "package",
+      "files": [
+        {
+          "path": "runtime/config/network_client.json",
+          "bytes": 227,
+          "sha256": "edc9fa719c9dfcca1be91f0b27a2a64be86506dacbb7be95c54817cb64a3fc12"
+        },
+        {
+          "path": "engine/GKK2.exe",
+          "bytes": 76607488,
+          "sha256": "d41f00a7962b6c106597d107229dcbaf755b874270723dd10dd431e0f23d6895"
+        },
+        {
+          "path": "engine/PlanarReflectorCPP.windows.template_release.x86_64.dll",
+          "bytes": 562176,
+          "sha256": "a37836be7268a625562b3a5030e04b0775be022007a8ea7b1d22496084e9286c"
+        },
+        {
+          "path": "runtime/config/client_runtime.json",
+          "bytes": 79,
+          "sha256": "bfea06a196fea3d052e4c3d747320cb6794ad7a51f4b85ef7786478755f4f6db"
+        },
+        {
+          "path": "runtime/config/release_packs.json",
+          "bytes": 268,
+          "sha256": "59b90c7fc0fb4de2688762f280cfc79831d07d8c83dab93ebe3eda71557cadc0"
+        },
+        {
+          "path": "使用方法.url",
+          "bytes": 68,
+          "sha256": "a7dffcd716daf30e7eb1d8cd7bcf88779082d8ef618ea70d06fa9ae48d39fbfb"
+        },
+        {
+          "path": "engine/GKK2.pck",
+          "bytes": 101305644,
+          "sha256": "57e6232de6b79c659d2a0e4e8ec289ba8408e34abffbc0ca719a9f8b72235cd4"
+        },
+        {
+          "path": "runtime/config/RELEASE_MANIFEST.json",
+          "bytes": 405,
+          "sha256": "aebf464acdedeee2db9324ea5d3f6e9de2e0df37c276f22d5b31d56a40e03868"
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "from_sha256": "bb0acef87ef709a66aa9613cb9401b2f8c074cbc47768e9ea7d1d827527a1267",
+      "to_sha256": "59df396c660ce74bfe2bf7012337bcbfe87cece74a9a4d58f506a05f019d81e3",
+      "bytes": 828995,
+      "sha256": "ae8c5f4ed9ffbc2b12568e82b9ac2e9e3ea6586c422c946b2f9cbbac6aa03f03",
       "kind": "patch"
     }
   ]
