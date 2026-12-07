@@ -1,12 +1,12 @@
 {
-  "version": "0.5.0",
-  "build": 5000,
+  "version": "0.5.1",
+  "build": 5001,
   "packages": [
     {
       "id": "core",
-      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.5.0/GKK2-Core-0.5.0-Windows.zip",
-      "bytes": 194887139,
-      "sha256": "22981ed6f969268776e45b193248c0b96d2f50adb3439ff62064105f734777fb"
+      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.5.1/GKK2-Core-0.5.1-Windows.zip",
+      "bytes": 194889026,
+      "sha256": "a21a130de24971f43ad032aa0b5c69edc60929dd86915cbcf466e1d72ef02990"
     },
     {
       "id": "pack1",
@@ -32,11 +32,11 @@
     },
     {
       "id": "core",
-      "from_sha256": "11aa2c40d09d219c36aef0b9335d9a8bad8d9b8b4364cb8f15f37c1dfca4bdeb",
-      "to_sha256": "22981ed6f969268776e45b193248c0b96d2f50adb3439ff62064105f734777fb",
-      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.5.0/GKK2-Patch-core-v0.4.21-to-v0.5.0.zip",
-      "bytes": 2524189,
-      "sha256": "bf96067a2fb554d652912ca681bc99b5279ae4e160eb64d1bb5182494095bc79"
+      "from_sha256": "22981ed6f969268776e45b193248c0b96d2f50adb3439ff62064105f734777fb",
+      "to_sha256": "a21a130de24971f43ad032aa0b5c69edc60929dd86915cbcf466e1d72ef02990",
+      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.5.1/GKK2-Patch-core-v0.5.0-to-v0.5.1.zip",
+      "bytes": 914857,
+      "sha256": "4adf3ba4a76c17b53cd6892a41755b0361671014118b826796ceff3c932c0820"
     }
   ],
   "launcher": {
@@ -16063,6 +16063,62 @@
       "to_sha256": "22981ed6f969268776e45b193248c0b96d2f50adb3439ff62064105f734777fb",
       "bytes": 2524189,
       "sha256": "bf96067a2fb554d652912ca681bc99b5279ae4e160eb64d1bb5182494095bc79",
+      "kind": "patch"
+    },
+    {
+      "id": "core",
+      "bytes": 194889026,
+      "sha256": "a21a130de24971f43ad032aa0b5c69edc60929dd86915cbcf466e1d72ef02990",
+      "kind": "package",
+      "files": [
+        {
+          "path": "runtime/config/network_client.json",
+          "bytes": 227,
+          "sha256": "edc9fa719c9dfcca1be91f0b27a2a64be86506dacbb7be95c54817cb64a3fc12"
+        },
+        {
+          "path": "engine/GKK2.exe",
+          "bytes": 76607488,
+          "sha256": "d41f00a7962b6c106597d107229dcbaf755b874270723dd10dd431e0f23d6895"
+        },
+        {
+          "path": "engine/PlanarReflectorCPP.windows.template_release.x86_64.dll",
+          "bytes": 562176,
+          "sha256": "a37836be7268a625562b3a5030e04b0775be022007a8ea7b1d22496084e9286c"
+        },
+        {
+          "path": "runtime/config/client_runtime.json",
+          "bytes": 79,
+          "sha256": "bfea06a196fea3d052e4c3d747320cb6794ad7a51f4b85ef7786478755f4f6db"
+        },
+        {
+          "path": "runtime/config/release_packs.json",
+          "bytes": 268,
+          "sha256": "59b90c7fc0fb4de2688762f280cfc79831d07d8c83dab93ebe3eda71557cadc0"
+        },
+        {
+          "path": "使用方法.url",
+          "bytes": 68,
+          "sha256": "a7dffcd716daf30e7eb1d8cd7bcf88779082d8ef618ea70d06fa9ae48d39fbfb"
+        },
+        {
+          "path": "engine/GKK2.pck",
+          "bytes": 101298732,
+          "sha256": "eb1f6a940f26a7be63fdda78a2c01d1e826879cb9b2b9b794b394170c805df2f"
+        },
+        {
+          "path": "runtime/config/RELEASE_MANIFEST.json",
+          "bytes": 405,
+          "sha256": "69b3aad403504087e1d200c46704530e1f77eb75edb30f5feb3593b3c8ab55a7"
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "from_sha256": "22981ed6f969268776e45b193248c0b96d2f50adb3439ff62064105f734777fb",
+      "to_sha256": "a21a130de24971f43ad032aa0b5c69edc60929dd86915cbcf466e1d72ef02990",
+      "bytes": 914857,
+      "sha256": "4adf3ba4a76c17b53cd6892a41755b0361671014118b826796ceff3c932c0820",
       "kind": "patch"
     }
   ]
