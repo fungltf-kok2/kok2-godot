@@ -1,12 +1,12 @@
 {
-  "version": "0.5.4",
-  "build": 5004,
+  "version": "0.6.0",
+  "build": 5005,
   "packages": [
     {
       "id": "core",
-      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.5.4/GKK2-Core-0.5.4-Windows.zip",
-      "bytes": 194895938,
-      "sha256": "59df396c660ce74bfe2bf7012337bcbfe87cece74a9a4d58f506a05f019d81e3"
+      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.6.0/GKK2-Core-0.6.0-Windows.zip",
+      "bytes": 203919012,
+      "sha256": "e7bcb72645fe278e4a1e787a0d3f334514e536367fa07f929bcfd4f454ee48db"
     },
     {
       "id": "pack1",
@@ -32,11 +32,11 @@
     },
     {
       "id": "core",
-      "from_sha256": "bb0acef87ef709a66aa9613cb9401b2f8c074cbc47768e9ea7d1d827527a1267",
-      "to_sha256": "59df396c660ce74bfe2bf7012337bcbfe87cece74a9a4d58f506a05f019d81e3",
-      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.5.4/GKK2-Patch-core-v0.5.3-to-v0.5.4.zip",
-      "bytes": 828995,
-      "sha256": "ae8c5f4ed9ffbc2b12568e82b9ac2e9e3ea6586c422c946b2f9cbbac6aa03f03"
+      "from_sha256": "59df396c660ce74bfe2bf7012337bcbfe87cece74a9a4d58f506a05f019d81e3",
+      "to_sha256": "e7bcb72645fe278e4a1e787a0d3f334514e536367fa07f929bcfd4f454ee48db",
+      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.6.0/GKK2-Patch-core-v0.5.4-to-v0.6.0.zip",
+      "bytes": 12655437,
+      "sha256": "92ba2079d16ec2da7811588d7764cf91c964c837c22fa5b0a183c34f346b12e3"
     }
   ],
   "launcher": {
@@ -47,6 +47,10 @@
     "sha256": "9067c4f07a96300cc372eb000cd3874deba9b2641a2b6a9c4f8032015e08dbcf"
   },
   "announcements": [
+    {
+      "title": "0.6.0 更新",
+      "text": "加入海盜事件, 天氣系統及日夜循環"
+    },
     {
       "title": "0.5.4 更新",
       "text": "修正部分技能施放閃退問題"
@@ -16295,6 +16299,62 @@
       "to_sha256": "59df396c660ce74bfe2bf7012337bcbfe87cece74a9a4d58f506a05f019d81e3",
       "bytes": 828995,
       "sha256": "ae8c5f4ed9ffbc2b12568e82b9ac2e9e3ea6586c422c946b2f9cbbac6aa03f03",
+      "kind": "patch"
+    },
+    {
+      "id": "core",
+      "bytes": 203919012,
+      "sha256": "e7bcb72645fe278e4a1e787a0d3f334514e536367fa07f929bcfd4f454ee48db",
+      "kind": "package",
+      "files": [
+        {
+          "path": "runtime/config/network_client.json",
+          "bytes": 227,
+          "sha256": "edc9fa719c9dfcca1be91f0b27a2a64be86506dacbb7be95c54817cb64a3fc12"
+        },
+        {
+          "path": "engine/GKK2.exe",
+          "bytes": 76607488,
+          "sha256": "d41f00a7962b6c106597d107229dcbaf755b874270723dd10dd431e0f23d6895"
+        },
+        {
+          "path": "engine/PlanarReflectorCPP.windows.template_release.x86_64.dll",
+          "bytes": 562176,
+          "sha256": "a37836be7268a625562b3a5030e04b0775be022007a8ea7b1d22496084e9286c"
+        },
+        {
+          "path": "runtime/config/client_runtime.json",
+          "bytes": 79,
+          "sha256": "bfea06a196fea3d052e4c3d747320cb6794ad7a51f4b85ef7786478755f4f6db"
+        },
+        {
+          "path": "runtime/config/release_packs.json",
+          "bytes": 268,
+          "sha256": "59b90c7fc0fb4de2688762f280cfc79831d07d8c83dab93ebe3eda71557cadc0"
+        },
+        {
+          "path": "使用方法.url",
+          "bytes": 68,
+          "sha256": "a7dffcd716daf30e7eb1d8cd7bcf88779082d8ef618ea70d06fa9ae48d39fbfb"
+        },
+        {
+          "path": "engine/GKK2.pck",
+          "bytes": 110328716,
+          "sha256": "ccc0de5302bbde938c1341e73cc56f6cb31789d7c5d88b47dc517b836d39072d"
+        },
+        {
+          "path": "runtime/config/RELEASE_MANIFEST.json",
+          "bytes": 405,
+          "sha256": "53b5d88379e4d5b310b72123f377fb7fca8d7584753981d06a87654aeabfe85d"
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "from_sha256": "59df396c660ce74bfe2bf7012337bcbfe87cece74a9a4d58f506a05f019d81e3",
+      "to_sha256": "e7bcb72645fe278e4a1e787a0d3f334514e536367fa07f929bcfd4f454ee48db",
+      "bytes": 12655437,
+      "sha256": "92ba2079d16ec2da7811588d7764cf91c964c837c22fa5b0a183c34f346b12e3",
       "kind": "patch"
     }
   ]
