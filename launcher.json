@@ -4,7 +4,7 @@
   "packages": [
     {
       "id": "core",
-      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.6.5-b6006/GKK2-Core-0.6.5-Windows.zip",
+      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.6.5/GKK2-Core-0.6.5-Windows.zip",
       "bytes": 248902452,
       "sha256": "2545a29a310293e51c675a21a3c874255db8fed10f4a95b09e38be5200437aaf"
     },
@@ -34,7 +34,7 @@
       "id": "core",
       "from_sha256": "33b24751ce6450b3a7fa75b4b0b277411ded753c11c904ba61a408f9d63d46c3",
       "to_sha256": "2545a29a310293e51c675a21a3c874255db8fed10f4a95b09e38be5200437aaf",
-      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.6.5-b6006/GKK2-Patch-core-v0.6.5-to-v0.6.5.zip",
+      "url": "https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.6.5/GKK2-Patch-core-v0.6.5-to-v0.6.5.zip",
       "bytes": 1206160,
       "sha256": "5de1d6399f44edcec4373fd9ae05ecb8d4e2eba2ac4e2d920ad72b4947b9274a"
     }
@@ -47,10 +47,6 @@
     "sha256": "9067c4f07a96300cc372eb000cd3874deba9b2641a2b6a9c4f8032015e08dbcf"
   },
   "announcements": [
-    {
-      "title": "0.6.5 更新",
-      "text": "更新南區任務內容、效能優化"
-    },
     {
       "title": "0.6.5 更新",
       "text": "更新南區任務內容、效能優化"
