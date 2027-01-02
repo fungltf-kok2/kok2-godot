@@ -1,227 +1,454 @@
 <!doctype html>
+
 <html lang="zh-Hant-HK">
+
 <head>
+
   <meta charset="utf-8">
+
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <meta name="description" content="GKK2 重製測試的下載、安裝及更新方法。">
+
   <title>GKK2 重製測試｜安裝方法及其他資訊</title>
+
   <style>
+
     :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #161815; color: #f3eee4; line-height: 1.65; }
+
     body { margin: 0; }
+
     main { max-width: 40rem; margin: auto; padding: clamp(2rem, 7vw, 5rem) 1.5rem 3rem; }
+
     h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.15; margin: 0 0 .7rem; }
+
     h2 { font-size: 1.25rem; margin: 0 0 .6rem; }
+
     p, ol, ul { margin: 0 0 .9rem; }
+
     li + li { margin-top: .45rem; }
+
     a { color: #efc484; text-underline-offset: .2em; }
+
     a:focus-visible { outline: 2px solid #ffe1a9; outline-offset: 4px; border-radius: .2rem; }
+
     .download { display: inline-block; background: #edc080; color: #20170f; border-radius: .35rem; padding: .58rem 1.05rem; font-weight: 700; text-decoration: none; }
+
     .download:hover { background: #ffe0ac; }
+
     .muted { color: #c8c7ba; }
+
     section { border-top: 1px solid #59503e; margin-top: 1.7rem; padding-top: 1.25rem; }
+
     code { color: #f4d49e; overflow-wrap: anywhere; }
+
     .install-paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+
     .install-paths section { margin: 0; padding: 1.1rem; border: 1px solid #59503e; border-radius: .5rem; }
+
     .install-paths h2 small { display: block; font-size: .82rem; color: #c8c7ba; font-weight: 400; }
+
     @media (max-width: 40rem) { .install-paths { grid-template-columns: 1fr; } }
+
       html { scroll-behavior: smooth; }
+
     main { max-width: 49rem; }
+
     .install-paths section { position: relative; }
+
     .install-paths section > p:last-child { margin-bottom: 0; }
+
     .install-paths .download { position: relative; z-index: 1; }
+
     .card-action, .instruction-toggle {
+
       font: inherit; text-align: left; color: inherit; background: none; border: 0; padding: 0; cursor: pointer;
+
     }
+
     .card-action::after { position: absolute; inset: 0; content: ""; border-radius: .5rem; }
+
     .card-action:focus-visible, .instruction-toggle:focus-visible { outline: 2px solid #ffe1a9; outline-offset: 4px; }
+
     .install-paths section:has(.card-action):hover { border-color: #ab8a52; }
+
     .instruction { border: 1px solid #59503e; border-radius: .5rem; margin: .85rem 0 0; padding: 0; scroll-margin-top: 1rem; }
+
     .instruction h2 { margin: 0; }
+
     .instruction-toggle { display: flex; align-items: center; gap: .35rem; width: 100%; padding: .8rem 1rem; }
+
     .instruction-toggle:hover { color: #efc484; }
+
     .instruction-toggle svg { width: 1.25rem; height: 1.25rem; color: #efc484; transition: transform 240ms ease; }
+
     .instruction[data-open="true"] .instruction-toggle svg { transform: rotate(90deg); }
+
     .instruction-slide { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 300ms ease; }
+
     .instruction[data-open="true"] .instruction-slide { grid-template-rows: 1fr; }
+
     .instruction-content { overflow: hidden; min-height: 0; }
+
     .guide-step { margin: 0 1rem 1.3rem; }
+
     .guide-step:first-child { margin-top: .4rem; }
+
     .guide-step:has(+ .guide-step) { margin-bottom: 3.5rem; }
+
     .guide-step figcaption { margin-bottom: .45rem; font-weight: 600; }
+
     .guide-shot { position: relative; overflow: hidden; border-radius: .35rem; background: #202020; --annotation-orange: #ff8300; }
+
     .guide-shot img { width: 100%; height: auto; display: block; }
+
     .guide-shot svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
     .click-mark, .zip-mark, .drag-mark { fill: none; stroke-width: 3px; vector-effect: non-scaling-stroke; }
+
     .click-mark { stroke: #66e4e3; }
+
     .click-mark, .drag-mark { filter: drop-shadow(0 0 7px rgba(0, 0, 0, 0.6)); }
+
     .zip-mark, .drag-mark { stroke: var(--annotation-orange); }
+
     .drag-tip { fill: var(--annotation-orange); }
+
     @media (prefers-reduced-motion: reduce) {
+
       html { scroll-behavior: auto; }
+
       .instruction-slide, .instruction-toggle svg { transition: none; }
+
     }
+
   </style>
+
 </head>
+
 <body>
+
   <main>
+
     <header>
+
       <h1>GKK2 重製測試</h1>
+
     </header>
+
     <div class="install-paths">
+
       <section aria-labelledby="first-download">
+
         <h2 id="first-download"><button class="card-action" type="button" aria-controls="first-steps">首次下載</button></h2>
-        <p><a class="download" href="https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.6.5/GKK2-Core-0.6.5-Windows.zip">下載 Game Core</a></p>
+
+        <p><a class="download" href="https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.6.6/GKK2-Core-0.6.6-Windows.zip">下載 Game Core</a></p>
+
+
 
       </section>
+
       <section aria-labelledby="upgrade-042">
+
         <h2 id="upgrade-042"><button class="card-action" type="button" aria-controls="update-steps">從 0.4.2 更新 <small>11 月 23 日版本</small></button></h2>
+
         <p><a class="download" href="https://github.com/fungltf-kok2/kok2-godot/releases/download/v0.4.11/GKK2-Launcher-4012-Setup-Windows.zip">下載新版啟動器</a></p>
+
         <p>取代原有的GKK2.exe後, 使用啟動器即可自動更新遊戲</p>
 
+
+
       </section>
+
     </div>
+
 <div class="instructions"><section class="instruction" data-open="true">
+
       <h2><button class="instruction-toggle" id="first-toggle" type="button" aria-expanded="true" aria-controls="first-steps"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M13.1717 12.0007L8.22192 7.05093L9.63614 5.63672L16.0001 12.0007L9.63614 18.3646L8.22192 16.9504L13.1717 12.0007Z"></path></svg>首次安裝</button></h2>
+
       <div class="instruction-slide" id="first-steps" role="region" aria-labelledby="first-toggle">
+
         <div class="instruction-content">
+
         <figure class="guide-step">
+
           <figcaption>1. 開啟 Game Core ZIP，將裡面的 GKK2 資料夾拖到安裝位置。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/first-1.webp" width="1738" height="1322" loading="lazy" alt="開啟 Game Core ZIP，將裡面的 GKK2 資料夾拖到安裝位置。">
+
             <svg viewBox="0 0 1738 1322" aria-hidden="true"><rect class="zip-mark" x="77" y="65" width="349" height="41" rx="5"/><defs><marker id="first-1-arrow" markerWidth="22" markerHeight="22" refX="20" refY="11" orient="auto" markerUnits="userSpaceOnUse"><path class="drag-tip" d="M1 2 L20 11 L1 20 Z"/></marker></defs><path class="drag-mark" d="M 242 461 C 628 461 1120 691 1565 694" marker-end="url(#first-1-arrow)"/></svg>
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>2. 開啟解壓後的 GKK2 資料夾。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/first-2.webp" width="1738" height="1322" loading="lazy" alt="開啟解壓後的 GKK2 資料夾。">
+
             <svg viewBox="0 0 1738 1322" aria-hidden="true"><circle class="click-mark" cx="1528.27" cy="642.25" r="75.01"/></svg>
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>3. 開啟資料夾內的 GKK2.exe。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/first-3.webp" width="1738" height="1322" loading="lazy" alt="開啟資料夾內的 GKK2.exe。">
+
             <svg viewBox="0 0 1738 1322" aria-hidden="true"><circle class="click-mark" cx="820.39" cy="464.11" r="112.51"/></svg>
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>4. 若出現 Windows SmartScreen 提示，確認檔案來自本頁後，點擊「其他資訊」。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/first-4.webp" width="1738" height="1322" loading="lazy" alt="若出現 Windows SmartScreen 提示，確認檔案來自本頁後，點擊「其他資訊」。">
+
             <svg viewBox="0 0 1738 1322" aria-hidden="true"><circle class="click-mark" cx="464.11" cy="506.30" r="65.63"/></svg>
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>5. 點擊「仍要執行」。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/first-5.webp" width="1738" height="1322" loading="lazy" alt="點擊「仍要執行」。">
+
             <svg viewBox="0 0 1738 1322" aria-hidden="true"><circle class="click-mark" cx="1073.54" cy="1153.23" r="84.38"/></svg>
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>6. 在啟動器點擊「自動下載並安裝」。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/first-6.webp" width="1738" height="1322" loading="lazy" alt="在啟動器點擊「自動下載並安裝」。">
+
             <svg viewBox="0 0 1738 1322" aria-hidden="true"><circle class="click-mark" cx="1115.73" cy="1050.10" r="117.20"/></svg>
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>7. 等候下載及安裝完成。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/first-7.webp" width="1738" height="1322" loading="lazy" alt="等候下載及安裝完成。">
+
             
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>8. 點擊「開始遊戲」。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/first-8.webp" width="1738" height="1322" loading="lazy" alt="點擊「開始遊戲」。">
+
             <svg viewBox="0 0 1738 1322" aria-hidden="true"><circle class="click-mark" cx="1111.04" cy="1050.10" r="107.82"/></svg>
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>9. 如未有帳號，在登入畫面右下角點擊「註冊帳號」。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/update-8.webp" width="1420" height="1270" loading="lazy" alt="如未有帳號，在登入畫面右下角點擊「註冊帳號」。">
+
             <svg viewBox="0 0 1420 1270" aria-hidden="true"><circle class="click-mark" cx="1098.87" cy="1058.78" r="67.55"/></svg>
+
           </div>
+
         </figure>
+
         </div>
+
       </div>
+
     </section><section class="instruction" data-open="false">
+
       <h2><button class="instruction-toggle" id="update-toggle" type="button" aria-expanded="false" aria-controls="update-steps"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M13.1717 12.0007L8.22192 7.05093L9.63614 5.63672L16.0001 12.0007L9.63614 18.3646L8.22192 16.9504L13.1717 12.0007Z"></path></svg>從0.4.2 更新</button></h2>
+
       <div class="instruction-slide" id="update-steps" role="region" aria-labelledby="update-toggle" inert>
+
         <div class="instruction-content">
+
         <figure class="guide-step">
+
           <figcaption>1. 關閉遊戲及啟動器。開啟新版啟動器 ZIP，將 GKK2.exe 拖到原有的 GKK2 資料夾。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/update-1.webp" width="1420" height="1270" loading="lazy" alt="關閉遊戲及啟動器。開啟新版啟動器 ZIP，將 GKK2.exe 拖到原有的 GKK2 資料夾。">
+
             <svg viewBox="0 0 1420 1270" aria-hidden="true"><rect class="zip-mark" x="959" y="645" width="350" height="42" rx="5"/><defs><marker id="update-1-arrow" markerWidth="22" markerHeight="22" refX="20" refY="11" orient="auto" markerUnits="userSpaceOnUse"><path class="drag-tip" d="M1 2 L20 11 L1 20 Z"/></marker></defs><path class="drag-mark" d="M 903 1000 C 774 1000 710 826 593 779" marker-end="url(#update-1-arrow)"/></svg>
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>2. 選擇「取代目的地中的檔案」。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/update-2.webp" width="1420" height="1270" loading="lazy" alt="選擇「取代目的地中的檔案」。">
+
             <svg viewBox="0 0 1420 1270" aria-hidden="true"><circle class="click-mark" cx="675.53" cy="878.19" r="130.60"/></svg>
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>3. 開啟新版啟動器。若出現 Windows SmartScreen 提示，確認檔案來自本頁後，點擊「其他資訊」。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/update-3.webp" width="1420" height="1270" loading="lazy" alt="開啟新版啟動器。若出現 Windows SmartScreen 提示，確認檔案來自本頁後，點擊「其他資訊」。">
+
             <svg viewBox="0 0 1420 1270" aria-hidden="true"><circle class="click-mark" cx="328.76" cy="481.88" r="63.05"/></svg>
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>4. 點擊「仍要執行」。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/update-4.webp" width="1420" height="1270" loading="lazy" alt="點擊「仍要執行」。">
+
             <svg viewBox="0 0 1420 1270" aria-hidden="true"><circle class="click-mark" cx="891.70" cy="1121.38" r="85.57"/></svg>
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>5. 在啟動器點擊「自動下載並安裝」。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/update-5.webp" width="1420" height="1270" loading="lazy" alt="在啟動器點擊「自動下載並安裝」。">
+
             <svg viewBox="0 0 1420 1270" aria-hidden="true"><circle class="click-mark" cx="1175.43" cy="1040.32" r="121.60"/></svg>
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>6. 等候下載及安裝完成。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/update-6.webp" width="1420" height="1270" loading="lazy" alt="等候下載及安裝完成。">
+
             
+
           </div>
+
         </figure><figure class="guide-step">
+
           <figcaption>7. 點擊「開始遊戲」。</figcaption>
+
           <div class="guide-shot">
+
             <img src="images/launcher-guide/update-7.webp" width="1420" height="1270" loading="lazy" alt="點擊「開始遊戲」。">
+
             <svg viewBox="0 0 1420 1270" aria-hidden="true"><circle class="click-mark" cx="1170.92" cy="1040.32" r="121.60"/></svg>
+
           </div>
+
         </figure>
+
         </div>
+
       </div>
+
     </section></div>
+
   </main>
+
 <script>
+
   const setOpen = (button, open) => {
+
     button.setAttribute('aria-expanded', String(open));
+
     button.closest('.instruction').dataset.open = String(open);
+
     document.getElementById(button.getAttribute('aria-controls')).inert = !open;
+
   };
+
   const toggles = [...document.querySelectorAll('.instruction-toggle')];
+
   for (const button of toggles) {
+
     button.addEventListener('click', () => setOpen(button, button.getAttribute('aria-expanded') !== 'true'));
+
   }
+
   const panels = [...document.querySelectorAll('.instruction-slide')];
+
   let latestSelection = 0;
+
   for (const action of document.querySelectorAll('.card-action')) {
+
     const targetId = action.getAttribute('aria-controls');
+
     const target = document.getElementById(targetId);
+
     const heading = document.getElementById(target.getAttribute('aria-labelledby'));
+
     const select = async (moveFocus) => {
+
       const selection = ++latestSelection;
+
       for (const toggle of toggles) setOpen(toggle, toggle === heading);
+
       if (moveFocus) heading.focus({preventScroll: true});
+
       // The other panel can collapse above this heading and change its position.
+
       const transitions = panels.flatMap(panel => panel.getAnimations());
+
       await Promise.allSettled(transitions.map(transition => transition.finished));
+
       if (selection === latestSelection && heading.getAttribute('aria-expanded') === 'true') {
+
         heading.closest('.instruction').scrollIntoView({block: 'start'});
+
       }
+
     };
+
     action.addEventListener('click', () => select(true));
+
     action.closest('section').querySelector('.download').addEventListener('click', () => select(false));
+
   }
+
 </script>
+
 </body>
+
 </html>
+
